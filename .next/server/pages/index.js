@@ -1,0 +1,18 @@
+const CHUNK_PUBLIC_PATH = "server/pages/index.js";
+const runtime = require("../chunks/ssr/[turbopack]_runtime.js");
+runtime.loadChunk("server/chunks/ssr/node_modules_bf671b14._.js");
+runtime.loadChunk("server/chunks/ssr/[root-of-the-server]__a1d316d0._.js");
+runtime.loadChunk("server/chunks/ssr/pages__app_9120ef7d.js");
+runtime.loadChunk("server/chunks/ssr/components_Home_CoreFeature_jsx_7dff28bc._.js");
+runtime.loadChunk("server/chunks/ssr/[root-of-the-server]__3ec30de4._.js");
+runtime.loadChunk("server/chunks/ssr/node_modules_gsap_b267e1c3._.js");
+runtime.loadChunk("server/chunks/ssr/node_modules_react-icons_io5_index_mjs_d99fb21f._.js");
+runtime.loadChunk("server/chunks/ssr/node_modules_react-icons_pi_index_mjs_34863ce3._.js");
+runtime.loadChunk("server/chunks/ssr/node_modules_react-icons_tfi_index_mjs_77c201f1._.js");
+runtime.loadChunk("server/chunks/ssr/node_modules_react-icons_ri_index_mjs_93ab07ac._.js");
+runtime.loadChunk("server/chunks/ssr/node_modules_react-icons_rx_index_mjs_f6315842._.js");
+runtime.loadChunk("server/chunks/ssr/node_modules_react-icons_md_index_mjs_a52b9af3._.js");
+runtime.loadChunk("server/chunks/ssr/node_modules_react-icons_lib_6322dabf._.js");
+runtime.loadChunk("server/chunks/ssr/node_modules_1eac8236._.js");
+runtime.getOrInstantiateRuntimeModule("[project]/node_modules/next/dist/esm/build/templates/pages.js { INNER_PAGE => \"[project]/pages/index.js [ssr] (ecmascript)\", INNER_DOCUMENT => \"[project]/pages/_document.js [ssr] (ecmascript)\", INNER_APP => \"[project]/pages/_app.js [ssr] (ecmascript)\" } [ssr] (ecmascript)", CHUNK_PUBLIC_PATH);
+module.exports = runtime.getOrInstantiateRuntimeModule("[project]/node_modules/next/dist/esm/build/templates/pages.js { INNER_PAGE => \"[project]/pages/index.js [ssr] (ecmascript)\", INNER_DOCUMENT => \"[project]/pages/_document.js [ssr] (ecmascript)\", INNER_APP => \"[project]/pages/_app.js [ssr] (ecmascript)\" } [ssr] (ecmascript)", CHUNK_PUBLIC_PATH).exports;

@@ -1,0 +1,10 @@
+{
+  "[project]/components/Home/CoreFeature.jsx [client] (ecmascript, next/dynamic entry)": {
+    "id": "[project]/components/Home/CoreFeature.jsx [client] (ecmascript, next/dynamic entry)",
+    "files": [
+      "static/chunks/node_modules_gsap_94918889._.js",
+      "static/chunks/components_Home_CoreFeature_jsx_bab121dc._.js",
+      "static/chunks/components_Home_CoreFeature_jsx_79ccc9ed._.js"
+    ]
+  }
+}
